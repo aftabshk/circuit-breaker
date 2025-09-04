@@ -1,3 +1,6 @@
 [submodule "movie-service"]
 	path = movie-service
 	url = https://github.com/aftabshk/movie-service.git
+[submodule "recommendation-service"]
+	path = recommendation-service
+	url = https://github.com/aftabshk/recommendation-service.git
